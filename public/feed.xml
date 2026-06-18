@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>KitCat Journal</title>
+    <link>https://kitcat.pages.dev</link>
+    <description>A modern niche blog covering cat care, health, nutrition, and behavior — written for owners who want trustworthy, actionable advice.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 17 Jun 2026 13:58:28 GMT</lastBuildDate>
+    <atom:link href="https://kitcat.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title><![CDATA[Signs Your Cat Needs a Vet Visit Sooner Rather Than Later]]></title>
+      <link>https://kitcat.pages.dev/blog/signs-cat-needs-vet-visit/</link>
+      <guid isPermaLink="true">https://kitcat.pages.dev/blog/signs-cat-needs-vet-visit/</guid>
+      <description><![CDATA[Learn the subtle symptoms cats hide and when waiting could put their health at risk.]]></description>
+      <pubDate>Fri, 08 May 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[health]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Why Do Cats Knead? Behavior Explained]]></title>
+      <link>https://kitcat.pages.dev/blog/why-do-cats-knead/</link>
+      <guid isPermaLink="true">https://kitcat.pages.dev/blog/why-do-cats-knead/</guid>
+      <description><![CDATA[From kittenhood comfort to territory marking, here is what kneading tells you about your cat.]]></description>
+      <pubDate>Tue, 05 May 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[behavior]]></category>
+    </item>
+    <item>
+      <title><![CDATA[How to Choose the Right Cat Breed for Your Lifestyle]]></title>
+      <link>https://kitcat.pages.dev/blog/choose-right-cat-breed/</link>
+      <guid isPermaLink="true">https://kitcat.pages.dev/blog/choose-right-cat-breed/</guid>
+      <description><![CDATA[A practical guide to matching temperament, grooming needs, and energy levels with your home and daily routine.]]></description>
+      <pubDate>Fri, 01 May 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[cats]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Wet vs Dry Cat Food: What the Research Suggests]]></title>
+      <link>https://kitcat.pages.dev/blog/wet-vs-dry-cat-food/</link>
+      <guid isPermaLink="true">https://kitcat.pages.dev/blog/wet-vs-dry-cat-food/</guid>
+      <description><![CDATA[Compare hydration, palatability, dental claims, and cost to build a feeding plan that fits your cat.]]></description>
+      <pubDate>Thu, 30 Apr 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[nutrition]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Indoor Cat Enrichment Ideas That Actually Work]]></title>
+      <link>https://kitcat.pages.dev/blog/indoor-cat-enrichment-ideas/</link>
+      <guid isPermaLink="true">https://kitcat.pages.dev/blog/indoor-cat-enrichment-ideas/</guid>
+      <description><![CDATA[Simple, budget-friendly enrichment strategies to prevent boredom and reduce destructive behavior.]]></description>
+      <pubDate>Sat, 18 Apr 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[cats]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Cat Vaccination Schedule Explained for New Owners]]></title>
+      <link>https://kitcat.pages.dev/blog/cat-vaccination-schedule-explained/</link>
+      <guid isPermaLink="true">https://kitcat.pages.dev/blog/cat-vaccination-schedule-explained/</guid>
+      <description><![CDATA[A clear breakdown of core and lifestyle vaccines, timing, and what to ask your veterinarian.]]></description>
+      <pubDate>Sun, 22 Mar 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[health]]></category>
+    </item>
+    <item>
+      <title><![CDATA[How to Introduce a New Cat to Your Home]]></title>
+      <link>https://kitcat.pages.dev/blog/introduce-new-cat-home/</link>
+      <guid isPermaLink="true">https://kitcat.pages.dev/blog/introduce-new-cat-home/</guid>
+      <description><![CDATA[A step-by-step decompression plan that reduces stress for resident pets and newcomers.]]></description>
+      <pubDate>Thu, 05 Mar 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[behavior]]></category>
+    </item>
+    <item>
+      <title><![CDATA[How Much Should You Feed an Adult Cat?]]></title>
+      <link>https://kitcat.pages.dev/blog/how-much-feed-adult-cat/</link>
+      <guid isPermaLink="true">https://kitcat.pages.dev/blog/how-much-feed-adult-cat/</guid>
+      <description><![CDATA[Use body condition scoring and calorie targets to avoid overfeeding without guesswork.]]></description>
+      <pubDate>Sat, 14 Feb 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[nutrition]]></category>
+    </item>
+  </channel>
+</rss>

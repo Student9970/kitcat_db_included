@@ -1,0 +1,106 @@
+[
+  {
+    "slug": "signs-cat-needs-vet-visit",
+    "title": "Signs Your Cat Needs a Vet Visit Sooner Rather Than Later",
+    "description": "Learn the subtle symptoms cats hide and when waiting could put their health at risk.",
+    "category": "health",
+    "tags": [
+      "health",
+      "symptoms",
+      "veterinary"
+    ],
+    "publishDate": "2026-05-08",
+    "featuredImage": "https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=1600&q=80"
+  },
+  {
+    "slug": "why-do-cats-knead",
+    "title": "Why Do Cats Knead? Behavior Explained",
+    "description": "From kittenhood comfort to territory marking, here is what kneading tells you about your cat.",
+    "category": "behavior",
+    "tags": [
+      "behavior",
+      "body language",
+      "comfort"
+    ],
+    "publishDate": "2026-05-05",
+    "featuredImage": "https://images.unsplash.com/photo-1573865526734-889877631053?auto=format&fit=crop&w=1600&q=80"
+  },
+  {
+    "slug": "choose-right-cat-breed",
+    "title": "How to Choose the Right Cat Breed for Your Lifestyle",
+    "description": "A practical guide to matching temperament, grooming needs, and energy levels with your home and daily routine.",
+    "category": "cats",
+    "tags": [
+      "breeds",
+      "adoption",
+      "beginners"
+    ],
+    "publishDate": "2026-05-01",
+    "featuredImage": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=1600&q=80"
+  },
+  {
+    "slug": "wet-vs-dry-cat-food",
+    "title": "Wet vs Dry Cat Food: What the Research Suggests",
+    "description": "Compare hydration, palatability, dental claims, and cost to build a feeding plan that fits your cat.",
+    "category": "nutrition",
+    "tags": [
+      "nutrition",
+      "feeding",
+      "hydration"
+    ],
+    "publishDate": "2026-04-30",
+    "featuredImage": "https://images.unsplash.com/photo-1513360371668-672743448177?auto=format&fit=crop&w=1600&q=80"
+  },
+  {
+    "slug": "indoor-cat-enrichment-ideas",
+    "title": "Indoor Cat Enrichment Ideas That Actually Work",
+    "description": "Simple, budget-friendly enrichment strategies to prevent boredom and reduce destructive behavior.",
+    "category": "cats",
+    "tags": [
+      "enrichment",
+      "indoor cats",
+      "toys"
+    ],
+    "publishDate": "2026-04-18",
+    "featuredImage": "https://images.unsplash.com/photo-1495360010541-f48722b34f7d?auto=format&fit=crop&w=1600&q=80"
+  },
+  {
+    "slug": "cat-vaccination-schedule-explained",
+    "title": "Cat Vaccination Schedule Explained for New Owners",
+    "description": "A clear breakdown of core and lifestyle vaccines, timing, and what to ask your veterinarian.",
+    "category": "health",
+    "tags": [
+      "vaccines",
+      "kittens",
+      "preventive care"
+    ],
+    "publishDate": "2026-03-22",
+    "featuredImage": "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=1600&q=80"
+  },
+  {
+    "slug": "introduce-new-cat-home",
+    "title": "How to Introduce a New Cat to Your Home",
+    "description": "A step-by-step decompression plan that reduces stress for resident pets and newcomers.",
+    "category": "behavior",
+    "tags": [
+      "multi-cat",
+      "adoption",
+      "stress"
+    ],
+    "publishDate": "2026-03-05",
+    "featuredImage": "https://images.unsplash.com/photo-1529778873920-4da4926a72c2?auto=format&fit=crop&w=1600&q=80"
+  },
+  {
+    "slug": "how-much-feed-adult-cat",
+    "title": "How Much Should You Feed an Adult Cat?",
+    "description": "Use body condition scoring and calorie targets to avoid overfeeding without guesswork.",
+    "category": "nutrition",
+    "tags": [
+      "portion size",
+      "weight management",
+      "feeding"
+    ],
+    "publishDate": "2026-02-14",
+    "featuredImage": "https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?auto=format&fit=crop&w=1600&q=80"
+  }
+]

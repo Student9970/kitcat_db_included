@@ -1,65 +1,92 @@
-import Image from "next/image";
+import { FeaturedArticle } from "@/components/articles/FeaturedArticle";
+import { ArticleCard } from "@/components/articles/ArticleCard";
+import { CategoryCard } from "@/components/categories/CategoryCard";
+import { NewsletterForm } from "@/components/forms/NewsletterForm";
+import { SearchBar } from "@/components/search/SearchBar";
+import { siteConfig } from "@/config/site";
+import {
+  getFeaturedArticles,
+  getLatestArticles,
+  getPopularCategories,
+} from "@/lib/content";
 
-export default function Home() {
+export const revalidate = 60;
+
+export default async function HomePage() {
+  const [featuredList, latest, categories] = await Promise.all([
+    getFeaturedArticles(1),
+    getLatestArticles(6),
+    getPopularCategories(4),
+  ]);
+  const featured = featuredList[0];
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div>
+      <section className="border-b border-zinc-200 bg-gradient-to-b from-amber-50/70 to-transparent dark:border-zinc-800 dark:from-zinc-900/60">
+        <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+          <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+            <div>
+              <p className="text-sm font-semibold uppercase tracking-[0.25em] text-amber-600 dark:text-amber-400">
+                {siteConfig.niche} niche journal
+              </p>
+              <h1 className="mt-4 max-w-3xl font-serif text-4xl font-semibold tracking-tight text-zinc-950 dark:text-white sm:text-5xl">
+                Modern cat care guides for owners who want clear, trustworthy answers.
+              </h1>
+              <p className="mt-5 max-w-2xl text-base leading-8 text-zinc-600 dark:text-zinc-300">
+                {siteConfig.description}
+              </p>
+              <div className="mt-8 max-w-xl">
+                <SearchBar />
+              </div>
+            </div>
+            {featured ? <FeaturedArticle article={featured} /> : null}
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+        <div className="flex items-end justify-between gap-4">
+          <div>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-amber-600 dark:text-amber-400">
+              Latest
+            </p>
+            <h2 className="mt-2 font-serif text-3xl font-semibold tracking-tight text-zinc-950 dark:text-white">
+              Fresh from the journal
+            </h2>
+          </div>
         </div>
-      </main>
+        <div className="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+          {latest.map((article, index) => (
+            <ArticleCard key={article.slug} article={article} priority={index < 2} />
+          ))}
+        </div>
+      </section>
+
+      <section className="bg-zinc-50 py-16 dark:bg-zinc-900/40">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="max-w-2xl">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-amber-600 dark:text-amber-400">
+              Explore
+            </p>
+            <h2 className="mt-2 font-serif text-3xl font-semibold tracking-tight text-zinc-950 dark:text-white">
+              Popular categories
+            </h2>
+          </div>
+          <div className="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+            {categories.map((category) => (
+              <CategoryCard
+                key={category.slug}
+                slug={category.slug}
+                count={category.count}
+              />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+        <NewsletterForm variant="hero" />
+      </section>
     </div>
   );
 }

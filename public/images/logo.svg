@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="KitCat Journal">
+  <rect width="120" height="120" rx="28" fill="#18181b"/>
+  <path d="M34 44c0-8 6-14 14-14h24c8 0 14 6 14 14v8c0 10-8 18-18 18H52c-10 0-18-8-18-18v-8z" fill="#fbbf24"/>
+  <circle cx="48" cy="52" r="4" fill="#18181b"/>
+  <circle cx="72" cy="52" r="4" fill="#18181b"/>
+  <path d="M52 64c4 4 12 4 16 0" stroke="#18181b" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M34 38l8-10M86 38l-8-10" stroke="#fbbf24" stroke-width="6" stroke-linecap="round"/>
+</svg>
